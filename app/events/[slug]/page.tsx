@@ -169,11 +169,19 @@ export async function EventDetail({
               <div className="text-xl font-medium text-brand-navy mb-2">
                 {textForLocale(locale, "名额已满，报名已截止", "名額已滿，報名已截止")}
               </div>
-              <p className="opacity-80 leading-relaxed">
+              <p className="opacity-80 leading-relaxed text-left">
                 {textForLocale(
                   locale,
-                  "感谢大家的热情支持！本场活动名额已满，不再接受新报名。已报名的朋友请留意确认邮件，届时准时参加。",
-                  "感謝大家的熱情支持！本場活動名額已滿，不再接受新報名。已報名的朋友請留意確認郵件，屆時準時參加。",
+                  "您好，很抱歉本次活动报名人数已达场地上限，无法再进行网上登记，为此给您带来的不便，深表歉意。如果您有任何疑问，可发邮件到",
+                  "您好，很抱歉本次活動報名人數已達場地上限，無法再進行網上登記，為此給您帶來的不便，深表歉意。如果您有任何疑問，可發郵件到",
+                )}
+                <a href="mailto:info@sanmu.ca" className="underline">info@sanmu.ca</a>
+                {textForLocale(locale, "询问，或发短信到", "詢問，或發短信到")}
+                <a href="sms:+12507266822" className="underline whitespace-nowrap">+1-250-726-6822</a>
+                {textForLocale(
+                  locale,
+                  "（此号码只接受短信，不接听电话）。谢谢！",
+                  "（此號碼只接受短信，不接聽電話）。謝謝！",
                 )}
               </p>
             </div>
